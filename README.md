@@ -1,0 +1,2 @@
+This is a beginner level python project which uses defining and calling out functions, using while loop and if/else/elif statement to complete the hurdle 3,4 and maze in reeborg's world.
+Copy the code from main.py and paste it in respective hurdles and maze in https://share.google/5RK9L5GbIecqgz5Qa
